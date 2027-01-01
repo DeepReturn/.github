@@ -1,6 +1,6 @@
-## Open source software from Bern
+## Our open source projects
 
-We build tools that keep your data on your own computer.
+Next to our work at DeepReturn GmbH in Bern, we also build open source software in our free time. These tools keep your data on your own computer.
 
 | Project | What it does | Start here |
 | --- | --- | --- |
